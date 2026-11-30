@@ -1,35 +1,35 @@
 {
-  "version": "0.5.8",
+  "version": "0.5.9",
   "assets": {
     "linux_amd64": {
-      "url": "https://github.com/vigolium/vigolium/releases/download/v0.5.8/vigolium_0.5.8_linux_amd64.tar.gz",
-      "sha256": "69e1243468bc4ee33bcdaad85be25b455a65a939cdfe8b131ece70724f211eb9",
-      "hash": "sha256-aeEkNGi8TuM7zarYW+JbRVplqTnN/osTHs5wck8hHrk=",
-      "name": "vigolium_0.5.8_linux_amd64.tar.gz"
+      "url": "https://github.com/vigolium/vigolium/releases/download/v0.5.9/vigolium_0.5.9_linux_amd64.tar.gz",
+      "sha256": "4ebfceb20a77aad3712a7f0402f238dce3813b2babdab00f17facc9ed93a0b30",
+      "hash": "sha256-Tr/Osgp3qtNxKn8EAvI43OOBOyur2rAPF/rMntk6CzA=",
+      "name": "vigolium_0.5.9_linux_amd64.tar.gz"
     },
     "linux_arm64": {
-      "url": "https://github.com/vigolium/vigolium/releases/download/v0.5.8/vigolium_0.5.8_linux_arm64.tar.gz",
-      "sha256": "49f2896cb67c3dd02b8ed5d2687f1748d8a9471b0f6edcfafbb9ef9317034344",
-      "hash": "sha256-SfKJbLZ8PdArjtXSaH8XSNipRxsPbtz6+7nvkxcDQ0Q=",
-      "name": "vigolium_0.5.8_linux_arm64.tar.gz"
+      "url": "https://github.com/vigolium/vigolium/releases/download/v0.5.9/vigolium_0.5.9_linux_arm64.tar.gz",
+      "sha256": "b97eccb5868842f12fd63c3652d5786ea5a7971e6d7cfd0f743c88f4c5b431c2",
+      "hash": "sha256-uX7MtYaIQvEv1jw2UtV4bqWnlx5tfP0PdDyI9MW0McI=",
+      "name": "vigolium_0.5.9_linux_arm64.tar.gz"
     },
     "darwin_amd64": {
-      "url": "https://github.com/vigolium/vigolium/releases/download/v0.5.8/vigolium_0.5.8_darwin_amd64.tar.gz",
-      "sha256": "602dcca5d198cebf9b0a333282e7a63fbf181be93b0973d9bbe8876944515fe5",
-      "hash": "sha256-YC3MpdGYzr+bCjMyguemP78YG+k7CXPZu+iHaURRX+U=",
-      "name": "vigolium_0.5.8_darwin_amd64.tar.gz"
+      "url": "https://github.com/vigolium/vigolium/releases/download/v0.5.9/vigolium_0.5.9_darwin_amd64.tar.gz",
+      "sha256": "abe15c84fa3fd1734e8192ef32eb7c12b8fa105573cd662d4747b6e65ffcc4d8",
+      "hash": "sha256-q+FchPo/0XNOgZLvMut8Erj6EFVzzWYtR0e25l/8xNg=",
+      "name": "vigolium_0.5.9_darwin_amd64.tar.gz"
     },
     "darwin_arm64": {
-      "url": "https://github.com/vigolium/vigolium/releases/download/v0.5.8/vigolium_0.5.8_darwin_arm64.tar.gz",
-      "sha256": "e1c5086786e437289b0fa00563bd265408a40b7f2132074910c2fb9a7bc44e6c",
-      "hash": "sha256-4cUIZ4bkNyibD6AFY70mVAikC38hMgdJEML7mnvETmw=",
-      "name": "vigolium_0.5.8_darwin_arm64.tar.gz"
+      "url": "https://github.com/vigolium/vigolium/releases/download/v0.5.9/vigolium_0.5.9_darwin_arm64.tar.gz",
+      "sha256": "c87c7f9692123619597a4399625447ea759e17ddeda391598d0b473e65fb912f",
+      "hash": "sha256-yHx/lpISNhlZekOZYlRH6nWeF93to5FZjQtHPmX7kS8=",
+      "name": "vigolium_0.5.9_darwin_arm64.tar.gz"
     },
     "windows_amd64": {
-      "url": "https://github.com/vigolium/vigolium/releases/download/v0.5.8/vigolium_0.5.8_windows_amd64.zip",
-      "sha256": "7659b0c6e2cc449e7b8c3cd4418448831356f68c3724c35e34f25d96a1e0353a",
-      "hash": "sha256-dlmwxuLMRJ57jDzUQYRIgxNW9ow3JMNeNPJdlqHgNTo=",
-      "name": "vigolium_0.5.8_windows_amd64.zip"
+      "url": "https://github.com/vigolium/vigolium/releases/download/v0.5.9/vigolium_0.5.9_windows_amd64.zip",
+      "sha256": "dab580d45ec8e83129eaa187f87d5bdb161757b87ee83817e24bcf2d3ba61941",
+      "hash": "sha256-2rWA1F7I6DEp6qGH+H1b2xYXV7h+6DgX4kvPLTumGUE=",
+      "name": "vigolium_0.5.9_windows_amd64.zip"
     }
   }
 }
